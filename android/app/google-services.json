@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "452897469775",
+    "project_id": "blogsapp-97ab6",
+    "storage_bucket": "blogsapp-97ab6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:452897469775:android:2a2a414524e27e9ff5c13a",
+        "android_client_info": {
+          "package_name": "com.example.blogsapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCB5IuT9YrDbk21QjvMEl_NEZ9c9PbIKUM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
